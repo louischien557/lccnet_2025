@@ -1,0 +1,1 @@
+print("iphone 17 good")
